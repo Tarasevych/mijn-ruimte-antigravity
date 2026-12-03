@@ -1,0 +1,24 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "mijn-ruimte",
+  "displayName": "Mijn Ruimte",
+  "version": "0.1.0",
+  "description": "Робота з Mijn Ruimte: пошта, календар, файли, дошка завдань і GitHub через власну адресу MCP з OAuth, без ключів у файлах.",
+  "suggestedPrompts": [
+    "Покажи, які сервіси Mijn Ruimte мені зараз доступні",
+    "Знайди в пошті й календарі все про завтрашню зустріч",
+    "Створи завдання на дошці з цього листа"
+  ],
+  "author": {
+    "name": "Тарасевич Павло",
+    "url": "https://tarasevych.com"
+  },
+  "homepage": "https://mcp.tarasevych.com/agenten#agent/antigravity",
+  "license": "Proprietary",
+  "keywords": [
+    "mijn-ruimte",
+    "tarasevych",
+    "mcp"
+  ],
+  "logo": "assets/logo.svg"
+}
